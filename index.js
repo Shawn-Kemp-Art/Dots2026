@@ -360,9 +360,10 @@ var renderTime;
     $fx.features(features);
     //$fx.preview();
 
-     //send to studio.shawnkemp.art
-     //studioAPI.setApiBase('http://localhost:3001');
-     if(new URLSearchParams(window.location.search).get('skart')){sendAllExports()}; 
+//Begin send to studio.shawnkemp.art **************************************************************
+     studioAPI.setApiBase('https://studio-shawnkemp-art.vercel.app');
+     if(new URLSearchParams(window.location.search).get('skart')){sendAllExports()};
+//End send to studio.shawnkemp.art **************************************************************
 
       var finalTime = new Date().getTime();
     renderTime = (finalTime - initialTime)/1000
