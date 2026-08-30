@@ -47,7 +47,7 @@ if(new URLSearchParams(window.location.search).get('d')){qcomplexity = -25/3*qco
 console.log(qcolors);
 console.log(qcomplexity);
 var qaspect = "4:5";
-if(new URLSearchParams(window.location.search).get('aspect')){qaspect = new URLSearchParams(window.location.search).get('aspect')}; //aspect ratio
+if(new URLSearchParams(window.location.search).get('aspect')){qaspect = new URLSearchParams(window.location.search).get('aspect')}; //aspect ratios
 
 
 var qorientation =R.random_int(1,2) < 2 ? "portrait" : "landscape";
