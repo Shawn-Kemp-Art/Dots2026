@@ -46,6 +46,7 @@ if(new URLSearchParams(window.location.search).get('d')){qcomplexity = new URLSe
 if(new URLSearchParams(window.location.search).get('d')){qcomplexity = -25/3*qcomplexity + 325/3};
 console.log(qcolors);
 console.log(qcomplexity);
+//the ability to chqnge th shape of the canvas
 var qaspect = "4:5";
 if(new URLSearchParams(window.location.search).get('aspect')){qaspect = new URLSearchParams(window.location.search).get('aspect')}; //aspect ratios
 
